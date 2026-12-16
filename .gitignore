@@ -1,0 +1,8 @@
+.dev-loop/sessions/
+.dev-loop/runs/
+.dev-loop/reviews/
+.dev-loop/plans/**/*.chat/
+.env
+node_modules/
+/.npm-cache/
+client/dist/
